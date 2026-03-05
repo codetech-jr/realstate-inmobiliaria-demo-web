@@ -1,0 +1,74 @@
+import Image from 'next/image';
+import { Search, ArrowRight } from 'lucide-react';
+
+export default function Hero() {
+    return (
+        <div className="relative w-full min-h-[500px] md:min-h-[600px] flex items-center justify-center overflow-hidden">
+            {/* Background Image */}
+            <div className="absolute inset-0 z-0">
+                <Image
+                    src="https://images.unsplash.com/photo-1631888415289-f54436f81d8f?w=1600&h=900&fit=crop"
+                    alt="Lujosa casa en Valles del Tuy"
+                    fill
+                    className="object-cover"
+                    priority
+                    sizes="100vw"
+                />
+                {/* Dark overlay for text readability */}
+                <div className="absolute inset-0 bg-gradient-to-r from-gray-900/90 via-gray-900/70 to-gray-900/40" />
+            </div>
+
+            {/* Content */}
+            <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 mt-10">
+                <div className="max-w-2xl">
+                    <div className="inline-flex items-center gap-2 bg-emerald-500/20 backdrop-blur-md border border-emerald-400/30 text-emerald-300 text-xs font-bold px-4 py-1.5 rounded-full mb-6 uppercase tracking-widest">
+                        Expertos Inmobiliarios
+                    </div>
+
+                    <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                        Encuentra el hogar de tus sueños en los{' '}
+                        <span className="text-emerald-400">Valles del Tuy</span>
+                    </h1>
+
+                    <p className="text-lg md:text-xl text-gray-300 mb-10 max-w-xl leading-relaxed">
+                        Casas, apartamentos y locales comerciales. Te acompañamos en cada paso con seguridad, transparencia y profesionalismo.
+                    </p>
+
+                    <div className="flex flex-col sm:flex-row gap-4">
+                        <button
+                            onClick={() => {
+                                document.getElementById('filtros')?.scrollIntoView({ behavior: 'smooth' });
+                            }}
+                            className="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 active:scale-95 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-emerald-500/30 transition-all duration-200 text-base"
+                        >
+                            <Search className="w-5 h-5" />
+                            Explorar Propiedades
+                        </button>
+
+                        <a
+                            href="https://wa.me/584120000000?text=Hola,%20deseo%20vender%20mi%20inmueble."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 active:scale-95 backdrop-blur-md border border-white/20 text-white font-bold px-8 py-4 rounded-xl transition-all duration-200 text-base"
+                        >
+                            Quiero Vender
+                            <ArrowRight className="w-5 h-5" />
+                        </a>
+                    </div>
+
+                    {/* Trust indicators */}
+                    <div className="mt-12 flex items-center gap-6 text-sm text-gray-400 font-medium">
+                        <div className="flex items-center gap-2">
+                            <span className="w-2 h-2 rounded-full bg-emerald-500" />
+                            +500 Cierres Exitosos
+                        </div>
+                        <div className="flex items-center gap-2">
+                            <span className="w-2 h-2 rounded-full bg-emerald-500" />
+                            Asesoría Legal Incluida
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+}
