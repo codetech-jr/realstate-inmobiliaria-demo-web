@@ -20,7 +20,7 @@ export default function Hero() {
 
             {/* Content */}
             <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 mt-10">
-                <div className="max-w-2xl">
+                <div className="max-w-2xl flex flex-col items-center md:items-start text-center md:text-left mx-auto md:mx-0">
                     <div className="inline-flex items-center gap-2 bg-brand-surface/20 backdrop-blur-md border border-brand-surface/30 text-brand-surface text-xs font-bold px-4 py-1.5 rounded-full mb-6 uppercase tracking-widest">
                         Expertos Inmobiliarios
                     </div>
@@ -34,7 +34,7 @@ export default function Hero() {
                         Casas, apartamentos y locales comerciales. Te acompañamos en cada paso con seguridad, transparencia y profesionalismo.
                     </p>
 
-                    <div className="flex flex-col sm:flex-row gap-4">
+                    <div className="flex flex-col sm:flex-row gap-4 w-full justify-center md:justify-start">
                         <button
                             onClick={() => {
                                 document.getElementById('filtros')?.scrollIntoView({ behavior: 'smooth' });
@@ -57,7 +57,7 @@ export default function Hero() {
                     </div>
 
                     {/* Trust indicators */}
-                    <div className="mt-12 flex items-center gap-6 text-sm text-gray-400 font-medium">
+                    <div className="mt-12 flex flex-col sm:flex-row items-center justify-center md:justify-start gap-4 sm:gap-6 text-sm text-gray-400 font-medium w-full">
                         <div className="flex items-center gap-2">
                             <span className="w-2 h-2 rounded-full bg-brand-accent" />
                             +500 Cierres Exitosos
