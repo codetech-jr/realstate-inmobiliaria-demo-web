@@ -36,7 +36,7 @@ export default function FilterModule({ filters, onFilterChange }: FilterModulePr
         <section className="bg-white rounded-2xl shadow-md border border-gray-100 p-5 mb-6">
             {/* Header */}
             <div className="flex items-center gap-2 mb-5">
-                <SlidersHorizontal className="w-4 h-4 text-emerald-500" />
+                <SlidersHorizontal className="w-4 h-4 text-brand-accent" />
                 <h2 className="text-sm font-semibold text-gray-700 uppercase tracking-wide">
                     Filtrar Propiedades
                 </h2>
@@ -53,8 +53,8 @@ export default function FilterModule({ filters, onFilterChange }: FilterModulePr
                             key={op}
                             onClick={() => update({ operation: op })}
                             className={`flex-1 py-2.5 px-3 rounded-xl text-sm font-semibold transition-all duration-200 ${filters.operation === op
-                                    ? 'bg-emerald-500 text-white shadow-md shadow-emerald-200'
-                                    : 'bg-gray-100 text-gray-600 hover:bg-gray-200 active:scale-95'
+                                ? 'bg-brand-accent text-white shadow-md shadow-brand-accent/30'
+                                : 'bg-gray-100 text-brand-primary hover:bg-gray-200 active:scale-95'
                                 }`}
                         >
                             {op}
@@ -71,7 +71,7 @@ export default function FilterModule({ filters, onFilterChange }: FilterModulePr
                 <select
                     value={filters.zone}
                     onChange={(e) => update({ zone: e.target.value })}
-                    className="w-full bg-gray-50 border border-gray-200 text-gray-800 text-sm rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-emerald-400 focus:border-transparent transition-all appearance-none cursor-pointer"
+                    className="w-full bg-gray-50 border border-gray-200 text-brand-primary text-sm rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-brand-accent focus:border-transparent transition-all appearance-none cursor-pointer"
                     style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b7280' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E")`, backgroundRepeat: 'no-repeat', backgroundPosition: 'right 14px center' }}
                 >
                     {ZONES.map((z) => (
@@ -88,7 +88,7 @@ export default function FilterModule({ filters, onFilterChange }: FilterModulePr
                     <label className="block text-xs font-medium text-gray-500">
                         Presupuesto Máximo
                     </label>
-                    <span className="text-sm font-bold text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">
+                    <span className="text-sm font-bold text-brand-accent bg-brand-accent/10 px-3 py-1 rounded-full">
                         Máx: {formatPrice(filters.maxPrice)}
                     </span>
                 </div>
@@ -100,9 +100,9 @@ export default function FilterModule({ filters, onFilterChange }: FilterModulePr
                         step={100}
                         value={filters.maxPrice}
                         onChange={(e) => update({ maxPrice: Number(e.target.value) })}
-                        className="w-full h-2 rounded-full appearance-none cursor-pointer accent-emerald-500"
+                        className="w-full h-2 rounded-full appearance-none cursor-pointer accent-brand-accent"
                         style={{
-                            background: `linear-gradient(to right, #10b981 0%, #10b981 ${pricePercent}%, #e5e7eb ${pricePercent}%, #e5e7eb 100%)`,
+                            background: `linear-gradient(to right, #E63946 0%, #E63946 ${pricePercent}%, #e5e7eb ${pricePercent}%, #e5e7eb 100%)`,
                         }}
                     />
                 </div>

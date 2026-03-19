@@ -15,19 +15,19 @@ export default function Hero() {
                     sizes="100vw"
                 />
                 {/* Dark overlay for text readability */}
-                <div className="absolute inset-0 bg-gradient-to-r from-gray-900/90 via-gray-900/70 to-gray-900/40" />
+                <div className="absolute inset-0 bg-gradient-to-r from-brand-primary/90 via-brand-primary/70 to-brand-primary/50" />
             </div>
 
             {/* Content */}
             <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 mt-10">
                 <div className="max-w-2xl">
-                    <div className="inline-flex items-center gap-2 bg-emerald-500/20 backdrop-blur-md border border-emerald-400/30 text-emerald-300 text-xs font-bold px-4 py-1.5 rounded-full mb-6 uppercase tracking-widest">
+                    <div className="inline-flex items-center gap-2 bg-brand-surface/20 backdrop-blur-md border border-brand-surface/30 text-brand-surface text-xs font-bold px-4 py-1.5 rounded-full mb-6 uppercase tracking-widest">
                         Expertos Inmobiliarios
                     </div>
 
-                    <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
-                        Encuentra el hogar de tus sueños en los{' '}
-                        <span className="text-emerald-400">Valles del Tuy</span>
+                    <h1 className="font-montserrat text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                        Encuentra el hogar de tus sueños con{' '}
+                        <span className="text-brand-accent">Confianza</span>
                     </h1>
 
                     <p className="text-lg md:text-xl text-gray-300 mb-10 max-w-xl leading-relaxed">
@@ -39,7 +39,7 @@ export default function Hero() {
                             onClick={() => {
                                 document.getElementById('filtros')?.scrollIntoView({ behavior: 'smooth' });
                             }}
-                            className="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 active:scale-95 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-emerald-500/30 transition-all duration-200 text-base"
+                            className="inline-flex items-center justify-center gap-2 bg-brand-accent hover:bg-brand-accent/90 active:scale-95 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-brand-accent/30 transition-all duration-200 text-base"
                         >
                             <Search className="w-5 h-5" />
                             Explorar Propiedades
@@ -59,11 +59,11 @@ export default function Hero() {
                     {/* Trust indicators */}
                     <div className="mt-12 flex items-center gap-6 text-sm text-gray-400 font-medium">
                         <div className="flex items-center gap-2">
-                            <span className="w-2 h-2 rounded-full bg-emerald-500" />
+                            <span className="w-2 h-2 rounded-full bg-brand-accent" />
                             +500 Cierres Exitosos
                         </div>
                         <div className="flex items-center gap-2">
-                            <span className="w-2 h-2 rounded-full bg-emerald-500" />
+                            <span className="w-2 h-2 rounded-full bg-brand-accent" />
                             Asesoría Legal Incluida
                         </div>
                     </div>

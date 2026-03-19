@@ -38,12 +38,7 @@ export default function PropertyCard({ property }: PropertyCardProps) {
                 />
                 {/* Overlay badges */}
                 <div className="absolute top-0 left-0 right-0 flex justify-between items-start p-3">
-                    <span
-                        className={`text-xs font-bold px-3 py-1 rounded-full shadow ${property.operationType === 'Venta'
-                                ? 'bg-blue-500 text-white'
-                                : 'bg-amber-400 text-amber-900'
-                            }`}
-                    >
+                    <span className="text-xs font-bold px-3 py-1 rounded-full shadow bg-brand-accent text-white">
                         {property.operationType}
                     </span>
                     <span className="text-xs font-semibold bg-black/50 text-white px-2.5 py-1 rounded-full backdrop-blur-sm">
@@ -63,11 +58,11 @@ export default function PropertyCard({ property }: PropertyCardProps) {
             <div className="p-4 flex flex-col flex-1 gap-3">
                 {/* Title & Zone */}
                 <div>
-                    <h3 className="text-base font-bold text-gray-900 leading-snug mb-1">
+                    <h3 className="font-montserrat text-base font-bold text-brand-primary leading-snug mb-1">
                         {property.title}
                     </h3>
                     <div className="flex items-center gap-1 text-gray-500">
-                        <MapPin className="w-3.5 h-3.5 text-emerald-500 flex-shrink-0" />
+                        <MapPin className="w-3.5 h-3.5 text-brand-accent flex-shrink-0" />
                         <span className="text-xs font-medium">{property.zone}, Charallave</span>
                     </div>
                 </div>
@@ -97,7 +92,7 @@ export default function PropertyCard({ property }: PropertyCardProps) {
                     {displayFeatures.map((feature) => (
                         <span
                             key={feature}
-                            className="inline-flex items-center gap-1 text-xs font-medium text-emerald-700 bg-emerald-50 border border-emerald-100 px-2.5 py-1 rounded-full"
+                            className="inline-flex items-center gap-1 text-xs font-medium text-brand-primary bg-brand-surface border border-gray-200 px-2.5 py-1 rounded-full"
                         >
                             <Tag className="w-3 h-3" />
                             {feature}
@@ -110,7 +105,7 @@ export default function PropertyCard({ property }: PropertyCardProps) {
                     href={whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-auto flex items-center justify-center gap-2.5 w-full bg-emerald-500 hover:bg-emerald-600 active:scale-95 text-white font-bold py-3.5 rounded-xl shadow-md shadow-emerald-200 transition-all duration-200 text-sm tracking-wide"
+                    className="mt-auto flex items-center justify-center gap-2.5 w-full bg-brand-accent hover:bg-brand-accent/90 active:scale-95 text-white font-bold py-3.5 rounded-xl shadow-md shadow-brand-accent/30 transition-all duration-200 text-sm tracking-wide"
                 >
                     <MessageCircle className="w-5 h-5" />
                     Consultar por WhatsApp
